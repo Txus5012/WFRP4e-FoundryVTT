@@ -18,35 +18,35 @@ export default function () {
   Hooks.once("setup", () => {
     game.wfrp4e.commands = new ChatCommands({
       table : {
-        description: `${game.i18n.localize("CHAT.CommandLine.Help.Table.Description")}`,
+        description: game.i18n.localize("CHAT.CommandLine.Help.Table.Description"),
         args : ["table", "modifier", "column"],
         defaultArg : "table",
         examples : "<br><span font-family:'monospaced'</span>/table critarm</span><br><span font-family:'monospaced'</span>/table mutatephys modifier=20 column=khorne</span>",
         callback: (table, modifier, column) => WFRP_Tables.handleTableCommand(table, {modifier, column})
       },
       pay: {
-        description: `${game.i18n.localize("CHAT.CommandLine.Help.Pay.Description")}`,
-        notes: `${game.i18n.localize("CHAT.CommandLine.Help.Pay.Notes")}`,
+        description: game.i18n.localize("CHAT.CommandLine.Help.Pay.Description"),
+        notes: game.i18n.localize("CHAT.CommandLine.Help.Pay.Notes"),
         args: ["amount", "for", "target"],
         defaultArg: "amount",
-        examples : `${game.i18n.localize("CHAT.CommandLine.Help.Pay.Examples")}`,
+        examples : game.i18n.localize("CHAT.CommandLine.Help.Pay.Examples"),
         callback: (amount, product, target) => PayMessageModel.handlePayCommand(amount, { target, product })
       },
       credit : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Credit.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Credit.Description"),
         args : ["amount", "mode", "split", "target", "reason"],
         defaultArg : "amount",
-        examples : `${game.i18n.localize("CHAT.CommandLine.Help.Credit.Examples")}`,
-        notes : `${game.i18n.localize("CHAT.CommandLine.Help.Credit.Notes")}`,
+        examples : game.i18n.localize("CHAT.CommandLine.Help.Credit.Examples"),
+        notes : game.i18n.localize("CHAT.CommandLine.Help.Credit.Notes"),
         callback : (amount, mode, split, target, reason) => CreditMessageModel.handleCreditCommand(amount, mode, {split, target, reason})
       },
       char: {
-        description: `${game.i18n.localize("CHAT.CommandLine.Help.Char.Description")}`,
+        description: game.i18n.localize("CHAT.CommandLine.Help.Char.Description"),
         args: [],
         callback: () => CharGenWfrp4e.start()
       },
       cond : {
-        description: `${game.i18n.localize("CHAT.CommandLine.Help.Condition.Description")}`,
+        description: game.i18n.localize("CHAT.CommandLine.Help.Condition.Description"),
         args : ["condition"],
         defaultArg: "condition",
         callback: (condition) => {
@@ -66,7 +66,7 @@ export default function () {
         }
       },
       prop : {
-        description: `${game.i18n.localize("CHAT.CommandLine.Help.Property.Description")}`,
+        description: game.i18n.localize("CHAT.CommandLine.Help.Property.Description"),
         args : ["property"],
         defaultArg : "property",
         callback : (property) => {
@@ -82,8 +82,8 @@ export default function () {
         }
       },
       name : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Name.Description")}`,
-        notes : `${game.i18n.localize("CHAT.CommandLine.Help.Name.Notes")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Name.Description"),
+        notes : game.i18n.localize("CHAT.CommandLine.Help.Name.Notes"),
         args : ["gender", "species"],
         defaultArg : "gender",
         callback : (gender, species) => {
@@ -93,10 +93,10 @@ export default function () {
         }
       },
       avail : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Avail.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Avail.Description"),
         args : ["rarity", "size", "modifier"],
         defaultArg : "rarity",
-        examples: `${game.i18n.localize("CHAT.CommandLine.Help.Avail.Examples")}`,
+        examples: game.i18n.localize("CHAT.CommandLine.Help.Avail.Examples"),
         callback : (rarity, size, modifier) => {
     
           // Call generator class to start the test, create message, send to chat, return false to not display user input of `/avail`
@@ -104,7 +104,7 @@ export default function () {
         }
       },
       corruption : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Corruption.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Corruption.Description"),
         args : ["strength", "skill", "source"],
         defaultArg : "strength",
         callback: (strength, skill, source) => {
@@ -112,7 +112,7 @@ export default function () {
         }
       },
       fear : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Fear.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Fear.Description"),
         args : ["rating", "source"],
         defaultArg : "rating",
         callback: (rating, source) => {
@@ -120,7 +120,7 @@ export default function () {
         }
       },
       terror : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Fear.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Fear.Description"),
         args : ["rating", "source"],
         defaultArg : "rating",
         callback: (rating, source) => {
@@ -128,7 +128,7 @@ export default function () {
         }
       },
       exp : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Exp.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Exp.Description"),
         args : ["amount", "reason"],
         defaultArg : "amount",
         callback: (amount, reason) => {
@@ -136,7 +136,7 @@ export default function () {
         }
       },
       travel : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Travel.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Travel.Description"),
         args : ["from", "to"],
         defaultArg : "from",
         callback: (from, to) => {
@@ -144,7 +144,7 @@ export default function () {
         }
       },
       trade : {
-        description : `${game.i18n.localize("CHAT.CommandLine.Help.Trade.Description")}`,
+        description : game.i18n.localize("CHAT.CommandLine.Help.Trade.Description"),
         args : [],
         callback: () => {
           game.wfrp4e.trade.attemptBuy();
