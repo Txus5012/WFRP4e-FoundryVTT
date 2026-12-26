@@ -429,11 +429,11 @@ export default class TradeGenerator
 
     async createMerchant()
     {
-        let species = (await game.wfrp4e.tables.rollTable("species"));
-		let speciesKey = species.species;
-		let speciesLabel = species.text.toLowerCase();
-        let gender = (await new Roll("1d2").roll({allowInteractive : false})).total == 1 ? game.i18n.localize("CHARGEN.Details.Male").toLowerCase() : game.i18n.localize("CHARGEN.Details.Female").toLowerCase();
-        let name = game.wfrp4e.names.generateName({ speciesKey, gender });
+        let speciesRoll = (await game.wfrp4e.tables.rollTable("species"));
+		let species = speciesRoll.species;
+		let speciesLabel = speciesRoll.text.toLowerCase();
+        let gender = (await new Roll("1d2").roll({allowInteractive : false})).total == 1 ? game.i18n.localize("CHARGEN.Details.Male").toLowerCase() : game.i18n.localize("CHARGEN.Details.Female").toLowerCase();	
+        let name = game.wfrp4e.names.generateName({ species, gender });
         let rolls = [d10(), d10(), d10()];
         let haggle = rolls.reduce((sum, val) => sum + val, 0) + 40;
         let dealmaker = rolls.filter(i => i == 10).length >= 2;
