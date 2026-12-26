@@ -1748,7 +1748,7 @@
     "TRADE.Price": "Current price",
     "TRADE.CargoTitle": "There is a cargo of <b> {name} </b> available in {town} !",
     "TRADE.Quality": "Quality",
-    "TRADE.MerchantData": "The cargo is sold by <b>{name}</b>, a {gender} {species} merchant (Haggle: {haggle})",
+    "TRADE.MerchantData": "The cargo is sold by <b>{name}</b>, a {gender} {speciesLabel} merchant (Haggle: {haggle})",
     "TRADE.MerchantTest": "<strong>Merchant Test</strong>: {SL} SL (Rolled {roll})",
     "Manage Trade": "Manage Trade",
     "TRADE.CreateCargoItem": "Create Item",
