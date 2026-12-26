@@ -4,7 +4,7 @@ export default class TradeDialog extends HandlebarsApplicationMixin(ApplicationV
     tag: "form",
     classes : ["warhammer"],
     window: {
-      title: "Trade",
+      title: "TRADE.Trade",
       contentClasses: ["standard-form"]
     },
     form: {

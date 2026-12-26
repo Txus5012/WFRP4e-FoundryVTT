@@ -1739,8 +1739,8 @@
     "TRAVEL.DangerVeryHigh" : "Very High",
     "TRAVEL.Helper" : "The distances are based on the document <i>Travel Distances in the Empire</i>, by <i>Jackdays</i>. The distances has been reviewed according to medieval historical documents about travelling. The direction of rivers flow has been also taken into account.<br><b>Usage</b> : <b>/travel town</b> or <b>/travel town1 town2</b> or <b>/travel</b>",
 
-    "Trade": "Trade",
     "TRADE.ChooseType": "Choose the type of Trade",
+    "TRADE.ErrorNoGazetteer": "No Gazeteer found",
     "TRADE.ManageCargo": "Manage Trade",
     "TRADE.Encumbrance": "Encumbrance",
     "TRADE.Enc": "Enc",

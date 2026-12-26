@@ -70,7 +70,7 @@ export default class TradeManager
         }
 
         return foundry.applications.api.DialogV2.wait({
-            window : {title : "Trade"},
+            window : {title : "TRADE.Trade"},
             content : game.i18n.localize("TRADE.ChooseType"),
             buttons
         })
@@ -82,7 +82,7 @@ export default class TradeManager
         
         if (!this.gazetteers[type]?.length)
         {
-            return ui.notifications.error("TRADE.ErrorNoGazetteer");
+            return ui.notifications.error(game.i18n.localize("TRADE.ErrorNoGazetteer"));
         }
 
         let settlementData = await new Promise(resolve => {
